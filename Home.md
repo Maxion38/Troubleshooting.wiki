@@ -7,6 +7,17 @@ Donnez un screenshot de l'output obtenu
 Indiquez ce que vous déduisez de cet output
 Liste des outils : ping, traceroute, ip a, dig/nslookup, nmap, netstat, links, mutt, affichage de fichiers systèmes, affichage de logs, ... 
 
+[client1] ping: www.google.com<br>
+Temporary failure in name resolution<br>
+[client1] ping: formation.lab<br>
+Temporary failure in name resolution<br>
+[client1] ping 192.168.0.4 pour voir si le serveur dhcp fonctionne<br>
+ok<br>
+[www] ping google.com<br> 
+fail<br>
+
+
+
 ## Description du problème 
 Où se trouve l'erreur?   
 Quel est le lien entre les symptômes et cette erreur? 
