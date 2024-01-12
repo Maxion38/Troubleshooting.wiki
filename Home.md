@@ -9,18 +9,24 @@ Liste des outils : ping, traceroute, ip a, dig/nslookup, nmap, netstat, links, m
 
 [client1] ping: www.google.com<br>
 Temporary failure in name resolution<br>
+[client1] ping 8.8.8.8<br>
+ok
 [client1] ping: formation.lab<br>
 Temporary failure in name resolution<br>
 [client1] ping 192.168.0.4 pour voir si le serveur dhcp fonctionne<br>
 ok<br>
 [www] ping google.com<br> 
 fail<br>
-
-
+[client1] nslookup www.google.com<br>
+;; connection timed out; no servers could be reached<br>
 
 ## Description du problème 
-Où se trouve l'erreur?   
-Quel est le lien entre les symptômes et cette erreur? 
+Le client ne peut paas navigeur sur google. Or nous pouvons ping internet (8.8.8.8) donc il y a un problème au niveau de la résolution dns. On test la résolution avec nslookup mais fail donc le serveur dns n'est peut être pas définis pour le client.
+
 ## Proposition de solution 
-Que faire pour régler le problème? 
-Comment valider que le problème est effectivement résolu? Donnez les commandes à utiliser et prouver que le bug est résolu en montrant l'output obtenu.
+[client1] nano etc/resolv.conf<br>
+ajout de la ligne:<br>
+nameserver 192.168.0.1<br>
+on reseigne le resolver pour le client.<br>
+[client1] ping www.google.com<br>
+ok
