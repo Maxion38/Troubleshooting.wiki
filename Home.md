@@ -13,7 +13,7 @@ fail<br>
 ;; connection timed out; no servers could be reached<br>
 
 ## Description du problème 
-Le client ne peut paas navigeur sur google. Or nous pouvons ping internet (8.8.8.8) donc il y a un problème au niveau de la résolution dns. On test la résolution avec nslookup mais fail donc le serveur dns n'est peut être pas définis pour le client.
+Le client ne peut pas naviger sur google. Or nous pouvons ping internet (8.8.8.8) donc il y a un problème au niveau de la résolution dns. On test la résolution avec nslookup mais fail donc le serveur dns n'est peut être pas définis pour le client.
 
 ## Proposition de solution 
 [client1] nano etc/resolv.conf<br>
