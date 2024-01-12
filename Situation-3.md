@@ -11,7 +11,7 @@ Lorsqu'on démarre le serveur soa on peut voir dans les logs ceci: <br>
 [soa] cat /etc/bind/formation.lab<br>
 
 ## Description du problème 
-Il y a un problème au niveau de l'écriture de notre fichier soa. Il manque un point dans une adresse et on renseigne mal notre adresse formation.lab.
+Il y a un problème au niveau de l'écriture de notre fichier formation.lab sur notre soa. Il manque un point dans une adresse et on renseigne mal notre adresse formation.lab.
 
 ## Proposition de solution 
 [soa/etc/bind] nano formation.lab 
