@@ -1,12 +1,4 @@
 ## Collecte des symptômes
-Quels outils sont intéressants dans cette situation ? Pour chacun d'eux : 
-
-Nommez-le
-Indiquez sur quelle machine (ou lien) vous l'utilisez, et avec quels paramètres 
-Donnez un screenshot de l'output obtenu 
-Indiquez ce que vous déduisez de cet output
-Liste des outils : ping, traceroute, ip a, dig/nslookup, nmap, netstat, links, mutt, affichage de fichiers systèmes, affichage de logs, ... 
-
 [client1] ping: www.google.com<br>
 Temporary failure in name resolution<br>
 [client1] ping 8.8.8.8<br>
