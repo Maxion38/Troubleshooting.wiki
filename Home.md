@@ -2,7 +2,7 @@
 [client1] ping: www.google.com<br>
 Temporary failure in name resolution<br>
 [client1] ping 8.8.8.8<br>
-ok
+ok<br>
 [client1] ping: formation.lab<br>
 Temporary failure in name resolution<br>
 [client1] ping 192.168.0.4 pour voir si le serveur dhcp fonctionne<br>
