@@ -39,3 +39,5 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 - Ajouter l'ip 192.168.0.3 dans le listen-on du soa
 - Tester la résolution dns avec dig et enfin la connectivité au réseau local avec ping www.woodytoys.lab. Et ping www.google.com fonctionne toujours
 ![Image13](https://github.com/user-attachments/assets/5e98114a-62a4-40d4-8da6-dd9d1beb7d09)
+
+# [Suivant: situation 3](https://github.com/Maxion38/Troubleshooting-DNS/wiki/Situation-2-‐-2024)
