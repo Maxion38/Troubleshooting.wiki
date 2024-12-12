@@ -29,7 +29,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 - L'erreur se trouve dans le named.conf du résolveur
 - Le allow-recursion n'acceptais pas la récursions pour notre réseau 192.168.0.0 mais pour 192.168.1.0 
 ![Image9](https://github.com/user-attachments/assets/a30a961d-3ad2-40c3-a28e-952fe82a4982)
-## solution 
+## Solution 
 - Remplacer 192.168.1.0 par 192.168.0.0 au bon endroit
 - Tester la résolution dns avec dig et enfin la conectivité au réseau avec ping www.woodytoys.lab 
 ![Image11](https://github.com/user-attachments/assets/c239fadd-48df-420b-b9ba-50d9a29e8b13)
