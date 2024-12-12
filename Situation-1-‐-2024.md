@@ -22,7 +22,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ### logs
 - du résolveur
 ![Image8](https://github.com/user-attachments/assets/a6b6bbe1-7729-44f3-9077-146f0d014d5e)
-- bingo on peut voir "... denied (allow-query did not match)" donc il faut aller check notre allow-query ou allow recursion dans le fichier config du résolveur
+- bingo on peut voir "... denied (allow-query did not match)" donc il faut aller check notre allow-query ou allow-recursion dans le fichier config du résolveur
 
 ## Erreur
 ### Mauvais réseau dans allow-recursion 
