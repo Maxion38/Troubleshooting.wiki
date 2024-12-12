@@ -11,8 +11,8 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ### dig
 - depuis un host : dig mail.woodytoys.lab <br>
 ![Image2](https://github.com/user-attachments/assets/b83f0290-3a0e-49ba-8bb4-2b3c28400952)
-- fail : connexion refused 
-- peut être plus un problème coté résolveur ducoup ou entre le soa et le resolver
+- fail : communication error to 192.168.0.3 et connexion refused 
+- un problème pour atteindre le soa 
 - depuis le soa : 
 ![Image1](https://github.com/user-attachments/assets/444ddd8c-688a-41d6-ad5a-70820f1e072a)
 - good
