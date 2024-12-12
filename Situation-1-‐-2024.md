@@ -4,15 +4,18 @@ ping www.google.com -> fail <br>
 ping 8.8.8.8 -> good <br>
 ping soa.woodytoys.lab -> fail <br>
 ping 192.168.0.3 -> good <br>
-* Etant donné que les ping sur l'ip passent mais que ceux sur les noms de domaines ne passent pas, je suspecte un problème de résolution DNS.
+fail -> Temporary failure in name résolution <br>
+* Etant donné que les ping sur l'ip passent mais que ceux sur les noms de domaines ne passent pas et au vu du message d'erreur, je suspecte un problème de résolution DNS donc soit au niveau du soa ou du resolver ou autre.
 ## Collecte des symptômes
-Quels outils d'investigation sont intéressants dans cette situation ? Pour chacun d'eux : 
+### dig
+- sur un host : dig www.woodytoys.lab <br>
+-> on ne reçoit pas d'ip dans answer section 
 
 ## Nommez-le
 Indiquez sur quelle machine (ou lien) vous l'utilisez, et avec quels paramètres 
 Donnez un screenshot de l'output obtenu 
 Indiquez ce que vous déduisez de cet output
-Liste des outils : Wireshark, ping, traceroute, ip a, dig/nslookup, netstat, affichage de fichiers systèmes, affichage de logs, nmap, ... 
+Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affichage de fichiers systèmes.
 
 ## Description du problème 
 Où se trouve l'erreur?   
