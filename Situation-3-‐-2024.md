@@ -29,3 +29,5 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ![Image8](https://github.com/user-attachments/assets/10d45ab6-771b-4db9-bfc9-a8491b9e5c57)
 - Tester la résolution dns avec dig et enfin la connectivité au réseau local avec ping mail.woodytoys.lab. Et ping www.google.com fonctionne toujours
 ![Image6](https://github.com/user-attachments/assets/e2659672-3800-4f0e-afab-07677271e033)
+
+# [Home](https://github.com/Maxion38/Troubleshooting-DNS/wiki/Home)
