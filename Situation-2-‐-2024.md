@@ -16,7 +16,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 - depuis le soa : <br>
 ![Image1](https://github.com/user-attachments/assets/444ddd8c-688a-41d6-ad5a-70820f1e072a)
 - good
-- donc problème entre le resolver et le soa
+- donc problème entre le resolver et le soa mais pas de problème de résolution de la part du soa
 
 ### wireshark
 - sur le liens du résolver
