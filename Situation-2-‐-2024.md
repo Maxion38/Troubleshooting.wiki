@@ -22,12 +22,12 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 - sur le liens du résolver
 ![Image6](https://github.com/user-attachments/assets/c9fe2f1a-65af-40c7-8ae9-a305782823a1)
 ![Image8](https://github.com/user-attachments/assets/2302aa6f-1c3b-4948-ae86-58c28e164b74)
-- on peut voir mail.woodytoys.lab.woodytoys.lab ce qui n'est pas normal
+- on peut voir mail.woodytoys.lab.woodytoys.lab ce qui ne semble pas normal
 
 ### logs
 - du résolveur
 ![Image10](https://github.com/user-attachments/assets/f8b93cdd-e3f7-4d78-8ce7-9876726615e2)
-- même chose on peut voir mail.woodytoys.lab.woodytoys.lab ce qui n'est pas normal
+- même chose on peut voir mail.woodytoys.lab.woodytoys.lab ce qui ne semble pas normal
 
 ## Erreur
 ### Oubli d'une ip dans le listen-on du soa
