@@ -31,7 +31,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ![Image9](https://github.com/user-attachments/assets/a30a961d-3ad2-40c3-a28e-952fe82a4982)
 ## Solution 
 - Remplacer 192.168.1.0 par 192.168.0.0 au bon endroit
-- Tester la résolution dns avec dig et enfin la conectivité au réseau avec ping www.woodytoys.lab 
+- Tester la résolution dns avec dig et enfin la connectivité au réseau avec ping www.woodytoys.lab 
 ![Image11](https://github.com/user-attachments/assets/c239fadd-48df-420b-b9ba-50d9a29e8b13)
 ![Image10](https://github.com/user-attachments/assets/9d08211d-3b73-4ab5-b32e-2f30c0c0ff07)
 
