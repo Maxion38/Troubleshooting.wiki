@@ -1,38 +1,41 @@
 ## Identification du problème
 ### Sur un host : 
-ping www.google.com -> fail <br>
+ping www.google.com -> good <br>
 ping 8.8.8.8 -> good <br>
-ping soa.woodytoys.lab -> fail <br>
-ping 192.168.0.3 -> good <br>
-fail -> Temporary failure in name résolution <br>
-* Etant donné que les ping sur l'ip passent mais que ceux sur les noms de domaines ne passent pas et au vu du message d'erreur, je suspecte un problème de résolution DNS donc soit au niveau du soa ou du resolver ou autre.
+ping mail.woodytoys.lab -> fail <br>
+ping 192.168.0.5 -> good <br>
+* On peut rapidement déduire que le probleme viens du coté réseau local (woodytoys) étant donné que coté google tout fonctionne mais que seul le ping sur un nom de domaine ne fonctionne pas donc surement un problème de dns au niveau du soa. Ou peut être un problème au niveau du résolveur.
 ## Collecte des symptômes
 Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affichage de fichiers systèmes. <br>
 
 ### dig
-- sur un host : dig www.woodytoys.lab <br>
-- on ne reçoit pas d'ip dans answer section 
-- problème de résolution dns
+- depuis un host : dig mail.woodytoys.lab <br>
+![Image2](https://github.com/user-attachments/assets/b83f0290-3a0e-49ba-8bb4-2b3c28400952)
+-> fail : connexion refused 
+-> peut être plus un problème coté résolveur ducoup ou entre le soa et le resolver
+- depuis le soa : 
+![Image1](https://github.com/user-attachments/assets/444ddd8c-688a-41d6-ad5a-70820f1e072a)
+-> good
+-> donc problème entre le resolver et le soa
 
 ### wireshark
 - sur le liens du résolver
-![Image6](https://github.com/user-attachments/assets/23a721cf-facc-4d56-8575-e8563a26d610)
-- on peut voir un "refused" de A www.woodytoys.lab ce qui veut peut être dire qu'on a un problème de configuration au niveau du résolveur qui refuse ce genre de requête donc il faut aller voir dans les fichier de configuration du résolveur
+![Image6](https://github.com/user-attachments/assets/c9fe2f1a-65af-40c7-8ae9-a305782823a1)
+![Image8](https://github.com/user-attachments/assets/2302aa6f-1c3b-4948-ae86-58c28e164b74)
+- on peut voir mail.woodytoys.lab.woodytoys.lab ce qui n'est pas normal
 
 ### logs
 - du résolveur
-![Image8](https://github.com/user-attachments/assets/a6b6bbe1-7729-44f3-9077-146f0d014d5e)
-- bingo on peut voir "... denied (allow-query did not match)" donc il faut aller check notre allow-query ou allow-recursion dans le fichier config du résolveur
+![Image10](https://github.com/user-attachments/assets/f8b93cdd-e3f7-4d78-8ce7-9876726615e2)
+- même chose on peut voir mail.woodytoys.lab.woodytoys.lab ce qui n'est pas normal
 
 ## Erreur
-### Mauvais réseau dans allow-recursion 
-- L'erreur se trouve dans le named.conf du résolveur
-- Le allow-recursion n'acceptais pas la récursions pour notre réseau 192.168.0.0 mais pour 192.168.1.0 
-![Image9](https://github.com/user-attachments/assets/a30a961d-3ad2-40c3-a28e-952fe82a4982)
-## Solution 
-- Remplacer 192.168.1.0 par 192.168.0.0 au bon endroit
-- Tester la résolution dns avec dig et enfin la conectivité au réseau avec ping www.woodytoys.lab 
-![Image11](https://github.com/user-attachments/assets/c239fadd-48df-420b-b9ba-50d9a29e8b13)
-![Image10](https://github.com/user-attachments/assets/9d08211d-3b73-4ab5-b32e-2f30c0c0ff07)
+### Oubli d'une ip dans le listen-on du soa
+- L'erreur se trouve dans le named.conf du soa
+- Le listen-on n'est pas configuré pour écouter sur son interface
+![Image9](https://github.com/user-attachments/assets/4e1ba1cf-635f-4ba3-b51a-6999df2da240)
 
- 
+## Solution 
+- Ajouter l'ip 192.168.0.3 dans le listen-on du soa
+- Tester la résolution dns avec dig et enfin la conectivité au réseau local avec ping www.woodytoys.lab et ping www.google.com fonctionne toujours
+![Image13](https://github.com/user-attachments/assets/5e98114a-62a4-40d4-8da6-dd9d1beb7d09)
