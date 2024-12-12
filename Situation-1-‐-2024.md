@@ -1,5 +1,9 @@
 ## Identification du problème
-Expliquez, du point de vue de l'utilisateur, ce qui ne marche pas dans l'infrastructure.  Utilisez pour cela les outils utilisateurs (ping, links, mutt, ...) et montrez les outputs obtenus.  
+# Sur un host : 
+ping www.google.com -> fail <br>
+ping 8.8.8.8 -> good <br>
+ping soa.woodytoys.lab -> fail <br>
+ping 192.168.0.3 -> good
 
 ## Collecte des symptômes
 Quels outils d'investigation sont intéressants dans cette situation ? Pour chacun d'eux : 
