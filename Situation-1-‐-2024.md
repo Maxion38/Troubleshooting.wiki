@@ -1,5 +1,5 @@
 ## Identification du problème
-# Sur un host : 
+### Sur un host : 
 ping www.google.com -> fail <br>
 ping 8.8.8.8 -> good <br>
 ping soa.woodytoys.lab -> fail <br>
