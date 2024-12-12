@@ -27,7 +27,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ## Erreur
 ### Mauvais réseau dans allow-recursion 
 - L'erreur se trouve dans le named.conf du résolveur
-- Le allow-recursion n'acceptais pas les récursions pour notre réseau 192.168.0.0 mais pour 192.168.1.0 
+- Le allow-recursion n'acceptais pas la récursions pour notre réseau 192.168.0.0 mais pour 192.168.1.0 
 ![Image9](https://github.com/user-attachments/assets/a30a961d-3ad2-40c3-a28e-952fe82a4982)
 ## solution 
 - Remplacer 192.168.1.0 par 192.168.0.0 au bon endroit
