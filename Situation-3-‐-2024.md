@@ -21,6 +21,12 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 
 - On peut en déduire qu'il y a un problème entre le resolver et le soa mais pas de problème de résolution de la part du soa
 
+### wireshark
+- sur le liens vers le résolver
+![Imdfage4](https://github.com/user-attachments/assets/70dfc856-d2db-45e0-baaf-d9b3bde520ad)
+- on peut voir que le resolver fais une requêtes itérative et contacte les root servers au lieu de contacter notre zone, notre resolver ne semble pas rediriger les requêtes destinées à notre zone woodytoys.lab. On peut donc en déduire qu'il pouurait y avoir un problème de frowarding. 
+
+
 ### Visites des fichiers configs
 - named.conf du soa et du résolveur
 - fichiers zones du soa
