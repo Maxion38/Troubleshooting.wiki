@@ -6,7 +6,7 @@ ping 192.168.0.5 -> good <br>
 ping mail.woodytoys.lab -> fail <br>
 fail -> mail.woodytoys.lab: Name or service not known
 
-* Aucun problème au niveau de la connexion à l'extérieur, les machines internes sont accesibles mais par contre elles ne sont pas accèsibles via leurs nom de domaine. Donc logiquement un problème de dns qui pourrait venir du résolveur ou du soa.
+* Aucun problème au niveau de la connexion à l'extérieur, les machines internes sont accesibles mais par contre elles ne sont pas accesibles via leurs nom de domaine. Donc logiquement un problème de dns qui pourrait venir du résolveur ou du soa.
 ## Collecte des symptômes
 Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affichage de fichiers systèmes. <br>
 
