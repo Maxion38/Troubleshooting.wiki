@@ -11,8 +11,9 @@ fail -> mail.woodytoys.lab: Name or service not known
 Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affichage de fichiers systèmes. <br>
 
 ### dig
-- depuis un host : dig mail.woodytoys.lab <br>
-- fail
+- depuis un host : dig mail.woodytoys.lab <br> -> fail
+- depuis le resolver -> fail
+- depuis le soa -> good
 - problème entre le resolver et le soa mais pas de problème de résolution de la part du soa
 
 ### Visites des fichiers configs
