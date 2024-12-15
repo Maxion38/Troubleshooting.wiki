@@ -24,7 +24,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ### wireshark
 - sur le liens vers le résolver
 ![Imdfage4](https://github.com/user-attachments/assets/70dfc856-d2db-45e0-baaf-d9b3bde520ad)
-- Le resolver renvois "No such name" ce qui s'ingnifie que le server ne trouve pas d'entrée correspondant au domaine demandé dans ces fichiers, donc il va effectuer des requêtes itérative et remonter jusqu'aux root servers (comme on peut le voir) au lieu de contacter notre zone, et donc évidemment il ne va rien trouver. La conclusion est que notre resolver ne semble pas rediriger les requêtes destinées à notre zone woodytoys.lab. On peut donc en déduire qu'il pouurait y avoir un problème de frowarding sur le resolver. 
+- Le resolver renvois "No such name" ce qui s'ignifie que le server ne trouve pas d'entrée correspondant au domaine demandé dans ses fichiers, donc il va effectuer des requêtes itérative et remonter jusqu'aux root servers (comme on peut le voir) au lieu de contacter notre zone, et donc évidemment il ne va rien trouver. La conclusion est que notre resolver ne semble pas rediriger les requêtes destinées à notre zone woodytoys.lab. On peut donc en déduire qu'il pouurait y avoir un problème de frowarding sur le resolver. 
 
 ### Visites des fichiers configs liés au forwarding
 - named.conf du résolveur
