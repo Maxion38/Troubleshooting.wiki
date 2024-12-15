@@ -24,16 +24,14 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ### wireshark
 - sur le liens vers le résolver
 ![Imdfage4](https://github.com/user-attachments/assets/70dfc856-d2db-45e0-baaf-d9b3bde520ad)
-- on peut voir que le resolver fais une requêtes itérative et contacte les root servers au lieu de contacter notre zone, notre resolver ne semble pas rediriger les requêtes destinées à notre zone woodytoys.lab. On peut donc en déduire qu'il pouurait y avoir un problème de frowarding. 
+- Le resolver renvois "No such name" ce qui s'ingnifie que le server ne trouve pas d'entrée correspondant au domaine demandé dans ces fichiers, donc il va effectuer des requêtes itérative et remonter jusqu'aux root servers (comme on peut le voir) au lieu de contacter notre zone, et donc évidemment il ne va rien trouver. La conclusion est que notre resolver ne semble pas rediriger les requêtes destinées à notre zone woodytoys.lab. On peut donc en déduire qu'il pouurait y avoir un problème de frowarding sur le resolver. 
 
-
-### Visites des fichiers configs
-- named.conf du soa et du résolveur
-- fichiers zones du soa
+### Visites des fichiers configs liés au forwarding
+- named.conf du résolveur
 
 ## Erreur
-### Manque du forward vers le soa sur le named.conf du résolver
-- L'erreur se trouve dans le named.conf du résolveur
+### Forward manquant vers le soa sur le named.conf du resolver
+- L'erreur se trouve dans le named.conf du resolver
 - Le named.conf ne contient pas de directive concerant le forward au soa pour la zone woodytoys.lab et la zone inverse
 ![Image7](https://github.com/user-attachments/assets/0ddfe1be-ce73-4fdb-9e58-ca0682817465)
 
