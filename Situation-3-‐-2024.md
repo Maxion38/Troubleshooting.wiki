@@ -12,8 +12,13 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 
 ### dig
 - depuis un host : dig mail.woodytoys.lab <br> -> fail
+![Image333333](https://github.com/user-attachments/assets/93753243-0899-45fb-8ba3-6a5ca8af99dd)
+
 - depuis le resolver -> fail
+
 - depuis le soa -> good
+![Image111](https://github.com/user-attachments/assets/845b9302-574b-4ee1-85bf-15c8c891fe17)
+
 - problème entre le resolver et le soa mais pas de problème de résolution de la part du soa
 
 ### Visites des fichiers configs
