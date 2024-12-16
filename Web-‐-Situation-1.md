@@ -20,7 +20,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 - mais je ne trouves pas d'autres pistes avec wireshark
 
 ### logs
-- aucunes erreurs détectées dans var/log/apache2 (www ou blog ou error.log)
+- aucune erreur détectée dans var/log/apache2 (www ou blog ou error.log)
 
 ### apache2ctl -S
 ![image](https://github.com/user-attachments/assets/8af951e4-755a-4fde-80ab-9c8df4f870da)
