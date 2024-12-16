@@ -10,6 +10,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 ### links
 - sur un host : links http://www.woodytoys.lab/www/index.html
 - error : The requested URL was not found on this server.
+> ce qui sugère que les fichiers du sites ne sont pas aux bons emplacements ou pas présents 
 - links http://www.woodytoys.lab/index.html
 - WWW Bienvenue 
 - Ce qui est bizzare et qui veut peut être dire qu'il n'y a pas les dossiers www et blog
