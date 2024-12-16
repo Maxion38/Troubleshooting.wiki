@@ -15,7 +15,11 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 - sur le liens du 
 
 ### logs
-- du 
+- aucunes erreurs détectées dans var/log/apache2 (www ou blog ou error.log)
+
+### apache2ctl -S
+![image](https://github.com/user-attachments/assets/8af951e4-755a-4fde-80ab-9c8df4f870da)
+
 
 ## Erreur
 ### Dire l'erreur
