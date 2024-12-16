@@ -23,7 +23,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 
 ### apache2ctl -S
 ![image](https://github.com/user-attachments/assets/8af951e4-755a-4fde-80ab-9c8df4f870da)
-
+- les 2 virtuals hosts sont bien présents.
 
 ## Erreur
 ### Dire l'erreur
