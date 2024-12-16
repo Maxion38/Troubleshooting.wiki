@@ -7,6 +7,11 @@ ping www.woodytoys.lab -> good <br>
 ## Collecte des symptômes
 Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
 
+
+#screens
+![image](https://github.com/user-attachments/assets/204620ea-d4d7-45c5-bf9d-4bd723167d5b)
+
+
 ### links
 - sur un host : links http://www.woodytoys.lab/www/index.html
 - error : The requested URL was not found on this server.
