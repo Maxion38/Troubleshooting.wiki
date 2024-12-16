@@ -1,8 +1,8 @@
 ## Identification du problème
 ### Sur un host : 
-links `http://www.woodytoys.lab` -> 404 not found : The requested URL was not found on this server. <br>
-links `http://www.woodytoys.lab/index.html` -> www - Bienvenue<br> 
-links `http://blog.woodytoys.lab` -> blog - Bienvenue<br>
+`links http://www.woodytoys.lab` -> 404 not found : The requested URL was not found on this server. <br>
+`links http://www.woodytoys.lab/index.html` -> www - Bienvenue<br> 
+`links http://blog.woodytoys.lab` -> blog - Bienvenue<br>
 
 * on a donc le problème que `www.woodytoys.lab` n'est pas accèsible sans préciser `/index.html`
 
