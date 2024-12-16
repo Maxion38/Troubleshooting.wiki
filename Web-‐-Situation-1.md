@@ -13,9 +13,9 @@ links `http://blog.woodytoys.lab` -> WWW Bienvenue<br>
 ## Collecte des symptômes
 Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
 
-
-#screens
-![image](https://github.com/user-attachments/assets/204620ea-d4d7-45c5-bf9d-4bd723167d5b)
+### wireshark 
+![image](https://github.com/user-attachments/assets/1ffab6ba-5bc3-462b-a32b-776ca657d094)
+- avec wireshark on peut confirmer que la requête pour blog.woodytoys.lab renvois la page www
 
 
 ### links
