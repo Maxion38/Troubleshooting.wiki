@@ -42,4 +42,5 @@ Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affich
 ![Image6](https://github.com/user-attachments/assets/e2659672-3800-4f0e-afab-07677271e033)
 - Tout fonctionne !
 
-# [Home](https://github.com/Maxion38/Troubleshooting-DNS/wiki/Home)
+
+# [Home](https://github.com/Maxion38/Troubleshooting/wiki/Troubleshooting-DNS)
