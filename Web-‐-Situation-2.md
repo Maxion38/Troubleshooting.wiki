@@ -25,9 +25,9 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 
 ## Erreur
 ### Problème de chemin d'accès
-![image](https://github.com/user-attachments/assets/d472333c-69f5-4fc4-a080-4454ac1cc1fc)
-- L'erreur est qu'il manque un / pour le virtual host du www
 ![Image2](https://github.com/user-attachments/assets/5dc0849e-34b3-4b1f-b856-95c998048586)
+- L'erreur est qu'il manque un / pour le chemin de la page dans virtual host du www
+
 
 ## Solution 
 
