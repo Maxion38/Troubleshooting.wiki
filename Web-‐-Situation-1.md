@@ -7,10 +7,9 @@ ping www.woodytoys.lab -> good <br>
 ## Collecte des symptômes
 Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
 
-### dig
-- sur un host : dig www.woodytoys.lab <br>
-- on ne reçoit pas d'ip dans answer section 
-- problème de résolution dns
+### links
+- sur un host : links http://www.woodytoys.lab/www/index.html
+- error loading http://www.woodytoys.lab/www/index.html : Connexion refused
 
 ### wireshark
 - sur le liens du résolver
