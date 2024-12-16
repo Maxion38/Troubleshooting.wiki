@@ -23,5 +23,5 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 
 ## Solution 
 
-# [Suivant: situation 2](https://github.com/Maxion38/Troubleshooting/wiki/Situation-2-%E2%80%90-2024)
+# [Suivant: situation 2](https://github.com/Maxion38/Troubleshooting/wiki/Troubleshooting-WEB)
  
