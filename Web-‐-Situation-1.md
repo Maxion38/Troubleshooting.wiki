@@ -4,8 +4,8 @@ ping www.google.com -> good <br>
 ping www.woodytoys.lab -> good <br>
 * Coté connexion et dns, tout va bien. 
 <br>
-links http://www.woodytoys.lab -> ça marche on reçoit : WWW Bienvenue<br>
-links http://blog.woodytoys.lab -> problème <br>
+links ```http://www.woodytoys.lab``` -> WWW Bienvenue<br>
+links http://blog.woodytoys.lab -> WWW Bienvenue<br>
 
 * problème : quand on essaie de contacer le blog, on reçoit : WWW Bienvenue. Donc la page www au lieu de celle blog.
 
