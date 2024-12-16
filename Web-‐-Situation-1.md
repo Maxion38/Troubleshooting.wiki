@@ -25,10 +25,11 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 ### apache2ctl -S
 ![image](https://github.com/user-attachments/assets/8af951e4-755a-4fde-80ab-9c8df4f870da)
 - les 2 virtuals hosts sont bien présents
+- mais si on observe bien on peut voir le potentiel problème
 
 ## Erreur
-### Dire l'erreur
-- L'erreur se trouve dans
+### Un des 2 host sur le port 8000
+- On peut voir qu'un des 2 virtuals host (blog) est 
 
 ## Solution 
 
