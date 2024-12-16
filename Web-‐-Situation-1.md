@@ -29,9 +29,13 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, afficha
 
 ## Erreur
 ### Un des 2 host sur le port 8000
-- On peut voir qu'un des 2 virtuals host (blog) est 
+- On peut voir qu'un des 2 virtuals host (blog) est configuré pour écouter sur le port 8000 au lieu de 80. Cela signifie qu'on devrait toujours préciser :8000 si on veut accèder au blog. De base le port 80 est utilisé quand on tape une adresse à atteindre.
 
 ## Solution 
+- Editer le fichier `/etc/apache2/sites-enabled/blog-woodytoys-lab.conf` et modifier :8000 en :80
+- Tester `links http://blog.woodytoys.lab`
+![image](https://github.com/user-attachments/assets/bfc32919-9a8a-4e2e-b44f-75796d1af83b)
+- ça fonctionne 
 
 # [Suivant: situation 2](https://github.com/Maxion38/Troubleshooting/wiki/Web-%E2%80%90-Situation-2)
  
