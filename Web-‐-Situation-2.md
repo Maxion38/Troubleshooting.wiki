@@ -7,21 +7,25 @@
 * on a donc le problème que `www.woodytoys.lab` n'est pas accèsible sans préciser `/index.html`
 
 ## Collecte des symptômes
-Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
+Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2ctl -S, affichage de fichiers systèmes. <br>
 
-### links
-- sur un host : links http://www.woodytoys.lab/www/index.html
-- error loading http://www.woodytoys.lab/www/index.html : Connexion refused
-
-### wireshark
-- sur le liens du 
+### wireshark 
+![image](https://github.com/user-attachments/assets/b026677d-057e-4156-98b5-f605c66758be)
+- sur wireshark on peut juste voir que effectivement pour `www.woodytoys.lab` le serveur renvois un "not found" mais je n'ai pas trouvé d'infos supplémentaires
 
 ### logs
-- du 
+![image](https://github.com/user-attachments/assets/7c5d923e-bea4-46ce-9291-e4f5d4205618)
+- dans les logs on peut bien voir les accès mais il n'y a pas d'erreurs dans les fichiers error.log
+
+### apache2ctl -S
+![image](https://github.com/user-attachments/assets/92394664-faf9-4ffd-a561-c6a32335e977)
+- ici ça deviens intéressant : on peut voir qu'il n'y a qu'un virtual host sur le port :80 avec des entrées pour blog et www. Or il devrait y avoir un virtual host pour www et un pour blog. 
+
+* Allons alors voir la configuration des virtuals host en gardant en tête que l'accès à www n'est possible que si on ajoute `/index.html`.
 
 ## Erreur
-### Dire l'erreur
-- L'erreur se trouve dans
+### Problème de chemin d'accès
+- L'erreur est qu'il manque un / pour le virtual host du www
 
 ## Solution 
 
