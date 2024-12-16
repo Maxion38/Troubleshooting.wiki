@@ -7,7 +7,8 @@ ping www.woodytoys.lab -> good <br>
 links http://www.woodytoys.lab <br>
 -> ça marche on reçoit : WWW Bienvenue<br>
 links http://blog.woodytoys.lab<br>
--> problème on reçoit : WWW Bienvenue. Donc la page www au lieu de celle blog
+-> 
+* problème : quand on essaie de contacer le blog, on reçoit : WWW Bienvenue. Donc la page www au lieu de celle blog.
 
 
 ## Collecte des symptômes
