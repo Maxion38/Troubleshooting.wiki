@@ -31,6 +31,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 ## Solution 
 - ajouter le `/` au bon endroit
 - tester avec `links http://www.woodytoys.lab`
+- ah ça fonctionne pas il faut retravailler
 
 # [Toutes les situations](https://github.com/Maxion38/Troubleshooting/wiki/Troubleshooting-WEB)
  
