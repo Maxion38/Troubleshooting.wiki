@@ -14,28 +14,17 @@ links `http://blog.woodytoys.lab` -> WWW Bienvenue<br>
 Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
 
 ### wireshark 
+- sur le lien vers le serveur www
 ![Image1](https://github.com/user-attachments/assets/3f71537b-a191-4463-92c1-b77841d0ce9a)
-
 - avec wireshark on peut confirmer que la requête pour blog.woodytoys.lab renvois la page www
-
-
-### links
-- sur un host : links http://www.woodytoys.lab/www/index.html
-- error : The requested URL was not found on this server.
-> ce qui sugère que les fichiers du sites ne sont pas aux bons emplacements ou pas présents 
-- links http://www.woodytoys.lab/index.html
-- WWW Bienvenue 
-- Ce qui est bizzare et qui veut peut être dire qu'il n'y a pas les dossiers www et blog
-
-### wireshark
-- sur le liens du 
+- mais je ne trouves pas d'autres pistes avec wireshark
 
 ### logs
 - aucunes erreurs détectées dans var/log/apache2 (www ou blog ou error.log)
 
 ### apache2ctl -S
 ![image](https://github.com/user-attachments/assets/8af951e4-755a-4fde-80ab-9c8df4f870da)
-- les 2 virtuals hosts sont bien présents.
+- les 2 virtuals hosts sont bien présents
 
 ## Erreur
 ### Dire l'erreur
