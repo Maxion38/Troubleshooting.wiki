@@ -26,10 +26,11 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 ## Erreur
 ### Problème de chemin d'accès
 ![Image2](https://github.com/user-attachments/assets/5dc0849e-34b3-4b1f-b856-95c998048586)
-- L'erreur est qu'il manque un / pour le chemin de la page dans virtual host du www
-
+- L'erreur est qu'il manque un `/` pour le chemin de la page dans le virtual host du www. Ce qui explique pourquoi on pouvait y accèder en ajoutant `/index.html`
 
 ## Solution 
+- ajouter le `/` au bon endroit
+- tester avec `links http://www.woodytoys.lab`
 
 # [Toutes les situations](https://github.com/Maxion38/Troubleshooting/wiki/Troubleshooting-WEB)
  
