@@ -1,13 +1,11 @@
 ## Identification du problème
 ### Sur un host : 
-ping 8.8.8.8 -> good <br>
-ping www.google.com -> fail <br>
-ping 192.168.0.3 -> good <br>
-ping soa.woodytoys.lab -> fail <br>
-fail -> Temporary failure in name résolution <br>
-* Etant donné que les ping sur l'ip passent mais que ceux sur les noms de domaines ne passent pas et au vu du message d'erreur, je suspecte un problème de résolution DNS donc soit au niveau du soa ou du resolver ou autre.
+ping www.google.com -> good <br>
+ping www.woodytoys.lab -> good <br>
+* Coté connexion et dns, tout va bien. 
+
 ## Collecte des symptômes
-Liste des outils potentiellements utiles : Wireshark, ping, dig/nslookup, affichage de fichiers systèmes. <br>
+Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
 
 ### dig
 - sur un host : dig www.woodytoys.lab <br>
