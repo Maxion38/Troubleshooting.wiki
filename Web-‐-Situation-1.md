@@ -3,6 +3,12 @@
 ping www.google.com -> good <br>
 ping www.woodytoys.lab -> good <br>
 * Coté connexion et dns, tout va bien. 
+<br>
+links http://www.woodytoys.lab <br>
+-> ça marche on reçoit : WWW Bienvenue<br>
+links http://blog.woodytoys.lab<br>
+-> problème on reçoit : WWW Bienvenue. Donc la page www au lieu de celle blog
+
 
 ## Collecte des symptômes
 Liste des outils potentiellements utiles : Wireshark, ping, links, logs, affichage de fichiers systèmes. <br>
