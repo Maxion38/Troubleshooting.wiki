@@ -30,7 +30,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 
 ## Solution 
 - supprimer la directive `DirectoryIndex home.html`
-- tester avec `links http://www.woodytoys.lab`
+- tester avec `links http://www.woodytoys.lab` <br>
 ![image](https://github.com/user-attachments/assets/65dc9b30-4d5a-4274-98d2-081343771151)
 ![image](https://github.com/user-attachments/assets/74c2ec4f-2768-443c-b49e-20fd170cd8c7)
 - ça fonctionne 
