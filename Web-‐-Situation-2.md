@@ -23,6 +23,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 
 * Allons alors voir la configuration des virtuals host en gardant en tête que l'accès à www n'est possible que si on ajoute `/index.html`.
 
+
 ## Erreur
 ### Problème de chemin d'accès
 ![Image2](https://github.com/user-attachments/assets/5dc0849e-34b3-4b1f-b856-95c998048586)
