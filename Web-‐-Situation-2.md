@@ -19,7 +19,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 
 ### apache2ctl -S
 ![image](https://github.com/user-attachments/assets/92394664-faf9-4ffd-a561-c6a32335e977)
-- ici ça deviens intéressant : on peut voir qu'il n'y a qu'un virtual host sur le port :80 avec des entrées pour blog et www. Or il devrait y avoir un virtual host pour www et un pour blog. 
+- rien de bien spécial ici.
 
 * Avec toutes ces informations on peut déduire qu'il y a un problème spécifique au www et dans ce qui touche au lien pour accèder au site, le site lui marche. On va donc checker la config du virtual host du www. 
 
