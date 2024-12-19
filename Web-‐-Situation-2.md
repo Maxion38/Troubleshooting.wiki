@@ -21,18 +21,19 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 ![image](https://github.com/user-attachments/assets/92394664-faf9-4ffd-a561-c6a32335e977)
 - ici ça deviens intéressant : on peut voir qu'il n'y a qu'un virtual host sur le port :80 avec des entrées pour blog et www. Or il devrait y avoir un virtual host pour www et un pour blog. 
 
-* Allons alors voir la configuration des virtuals host en gardant en tête que l'accès à www n'est possible que si on ajoute `/index.html`.
-
+* Avec toutes ces informations on peut déduire qu'il y a un problème spécifique au www et dans ce qui touche au lien pour accèder au site, le site lui marche. On va donc checker la config du virtual host du www. 
 
 ## Erreur
-### Problème de chemin d'accès
-![Image2](https://github.com/user-attachments/assets/5dc0849e-34b3-4b1f-b856-95c998048586)
-- L'erreur est qu'il manque un `/` pour le chemin de la page dans le virtual host du www. Ce qui explique pourquoi on pouvait y accèder en ajoutant `/index.html`
+### Directive problèmatique
+![Image1r](https://github.com/user-attachments/assets/ae0cb022-bc95-42ce-8531-571238ff600c)
+- Dans la config du virtual host www, on peut voir la directive `DirectoryIndex home.html` c'est cette directive qui pose problème voici ce qu'elle fait : elle définit le fichier qui sera automatiquement servi lorsqu'un client accède à un répertoire sans spécifier de fichier. Donc dans notre cas, si le client ne spécifie pas de fichier, le serveur va essaier de fournir home.html (qui n'existe peut-être pas d'ailleurs, d'où l'erreur)
 
 ## Solution 
-- ajouter le `/` au bon endroit
+- supprimer la directive `DirectoryIndex home.html`
 - tester avec `links http://www.woodytoys.lab`
-- ah ça fonctionne pas il faut retravailler
+![image](https://github.com/user-attachments/assets/65dc9b30-4d5a-4274-98d2-081343771151)
+![image](https://github.com/user-attachments/assets/74c2ec4f-2768-443c-b49e-20fd170cd8c7)
+- ça fonctionne 
 
 # [Toutes les situations](https://github.com/Maxion38/Troubleshooting/wiki/Troubleshooting-WEB)
  
