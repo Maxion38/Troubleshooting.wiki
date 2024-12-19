@@ -25,7 +25,7 @@ Liste des outils potentiellements utiles : Wireshark, ping, links, logs, apache2
 
 ## Erreur
 ### Directive problèmatique
-![Image1r](https://github.com/user-attachments/assets/ae0cb022-bc95-42ce-8531-571238ff600c)
+![Imagze2](https://github.com/user-attachments/assets/eb28a6c2-161b-4cbc-b43e-790613e8ae60)
 - Dans la config du virtual host www, on peut voir la directive `DirectoryIndex home.html` c'est cette directive qui pose problème voici ce qu'elle fait : elle définit le fichier qui sera automatiquement servi lorsqu'un client accède à un répertoire sans spécifier de fichier. Donc dans notre cas, si le client ne spécifie pas de fichier, le serveur va essaier de fournir home.html (qui n'existe peut-être pas d'ailleurs, d'où l'erreur)
 
 ## Solution 
